@@ -107,6 +107,7 @@ const words = [
 	'param', 'source', 'track', 'wbr',
 
 	//HTML属性
+	'alt=',
 	'accesskey=',
 	'autocapitalize=',
 	'autocomplete=',
